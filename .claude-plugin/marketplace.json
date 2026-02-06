@@ -1,0 +1,61 @@
+{
+  "name": "termix-skill",
+  "owner": {
+    "name": "Termix",
+    "email": "it@termix.ai"
+  },
+  "metadata": {
+    "description": "Blockchain and crypto operation skills for Claude - wallet management, transfers, swaps, bridges, NFTs, smart contracts, and block exploration",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "termix-core",
+      "description": "Core blockchain skills: wallet management, token transfers, balance checks",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/wallet",
+        "./skills/transfer"
+      ]
+    },
+    {
+      "name": "termix-defi",
+      "description": "DeFi skills: DEX swaps via OKX aggregator, cross-chain bridges",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/swap",
+        "./skills/bridge"
+      ]
+    },
+    {
+      "name": "termix-nft",
+      "description": "NFT skills: ERC721/ERC1155 viewing, transferring, and metadata",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/nft"
+      ]
+    },
+    {
+      "name": "termix-developer",
+      "description": "Developer skills: smart contract interaction, block exploration",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/contract",
+        "./skills/explorer"
+      ]
+    },
+    {
+      "name": "termix-storage",
+      "description": "Decentralized storage: BNB Greenfield file management",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/greenfield"
+      ]
+    }
+  ]
+}
