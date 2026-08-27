@@ -5,6 +5,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { registerEvm } from '../evm/index.js'
 import { registerGreenfield } from '../gnfd/index.js'
+import { registerSolana } from '../solana/index.js'
 import { logger } from '../utils/logger.js'
 
 export function createMcpServer(): McpServer {
@@ -18,6 +19,9 @@ export function createMcpServer(): McpServer {
 
   // Register Greenfield modules
   registerGreenfield(server)
+
+  // Register Solana modules
+  registerSolana(server)
 
   logger.info('MCP Server initialized with all modules')
 
